@@ -1,0 +1,23 @@
+h2 {
+  color: #0b0b0b;
+
+  text-align: center;
+ 
+}
+
+ul {
+ 
+  padding: 0;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+li {
+  background-color:antiquewhite;
+  margin-bottom: 5px;
+  padding: 10px;
+  font-size: 10px;
+  border-radius: 5px;
+}
+
+
